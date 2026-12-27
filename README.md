@@ -15,6 +15,22 @@ I build backend systems and pick them apart.
 ## Certifications
 
 <details>
+<summary><b>Hack The Box — Certified Web Exploitation Specialist (CWES)</b> — <a href="https://www.credly.com/badges/62c87acd-84b9-41cd-8cf9-d4ae2b154a5a/linked_in_profile">Verified</a></summary>
+
+Black box and white box web exploitation: LFI, SQLi, RCE, file upload bypasses, SSRF, SSTI, XSS, command injection, broken authentication.
+
+> **Exam:** Assessed by a proctored 7 day practical exam compromising multiple vulnerable web applications, with the objective of obtaining RCE on each.<br>Ending with a Professional bug bounty report on all vulnerabilities found, how to reproduce, and remediate findings.
+</details>
+
+<details>
+<summary><b>CompTIA Security+ (SY0-701)</b> — <a href="https://www.credly.com/badges/47d06c31-f3ef-4f23-8565-43aded8ab933">Verified</a></summary>
+
+Security fundamentals: threat analysis, vulnerability management, secure architecture, security operations, incident response, IAM, cryptography, risk management.
+
+> **Exam:** Assessed by a timed exam with performance-based questions that simulate hands-on security tasks.<br>
+</details>
+
+<details>
 <summary><b>PortSwigger — Burp Suite Certified Practitioner (BSCP)</b> — <i>Expected Jan 2026</i></summary>
 
 Black box web exploitation with Burp Suite Pro: XSS, CSRF, SQLi, SSRF, XXE, SSTI, OS command injection, HTTP request smuggling, web cache poisoning, insecure deserialization, prototype pollution, JWT and OAuth attacks, access control and authentication bypasses.
@@ -30,21 +46,6 @@ Adversarial machine learning, LLM prompt injection and jailbreaking, LLM output 
 > **Exam:** Assessed by a hands-on practical exam identifying and exploiting vulnerabilities in AI and ML systems.<br>Ending with a client-ready AI red team assessment report.
 </details>
 
-<details>
-<summary><b>Hack The Box — Certified Web Exploitation Specialist (CWES)</b> — <a href="https://www.credly.com/badges/62c87acd-84b9-41cd-8cf9-d4ae2b154a5a/linked_in_profile">Verified</a></summary>
-
-Black box and white box web exploitation: LFI, SQLi, RCE, file upload bypasses, SSRF, SSTI, XSS, command injection, broken authentication.
-
-> **Exam:** Assessed by a proctored 7 day practical exam compromising multiple vulnerable web applications, with the objective of obtaining RCE on each.<br>Ending with a Professional bug bounty report on all vulnerabilities found, how to reproduce, and remediate findings.
-</details>
-
-<details>
-<summary><b>CompTIA Security+ (SY0-701)</b> — <a href="https://www.credly.com/badges/47d06c31-f3ef-4f23-8565-43aded8ab933">Verified</a></summary>
-
-Security fundamentals: threat analysis, vulnerability management, secure architecture, security operations, incident response, IAM, cryptography, risk management.
-
-> **Exam:** Assessed by a timed exam with performance-based questions that simulate hands-on security tasks.<br>
-</details>
 
 ## Featured Projects
 
