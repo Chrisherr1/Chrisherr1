@@ -1,5 +1,5 @@
 # Christian Herrera
-Software Engineer & Security-Focused | Node.js • Spring Boot • Web Security • AI/LLM Security • System Design
+Associate Application Security Engineer | Node.js • Spring Boot • Web Security • AI/LLM Security • System Design
 
 I build backend systems and pick them apart.
 
@@ -15,7 +15,7 @@ I build backend systems and pick them apart.
 ## Certifications
 
 <details>
-<summary><b>PortSwigger — Burp Suite Certified Practitioner (BSCP)</b> — <i>Expected Dec 2026</i></summary>
+<summary><b>PortSwigger — Burp Suite Certified Practitioner (BSCP)</b> — <i>Expected Jan 2026</i></summary>
 
 Black box web exploitation with Burp Suite Pro: XSS, CSRF, SQLi, SSRF, XXE, SSTI, OS command injection, HTTP request smuggling, web cache poisoning, insecure deserialization, prototype pollution, JWT and OAuth attacks, access control and authentication bypasses.
 
@@ -23,7 +23,7 @@ Black box web exploitation with Burp Suite Pro: XSS, CSRF, SQLi, SSRF, XXE, SSTI
 </details>
 
 <details>
-<summary><b>Hack The Box — Certified Offensive AI Expert (COAE)</b> — <i>Expected Dec 2026</i></summary>
+<summary><b>Hack The Box — Certified Offensive AI Expert (COAE)</b> — <i>Expected March 2026</i></summary>
 
 Adversarial machine learning, LLM prompt injection and jailbreaking, LLM output exploitation, AI application and system security, AI defense, and AI privacy. Curriculum co-developed with Google and aligned to Google's SAIF, the OWASP ML Security Top 10, OWASP Agentic Top 10, and the OWASP Top 10 for LLM Applications 2025.
 
