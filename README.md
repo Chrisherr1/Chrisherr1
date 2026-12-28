@@ -1,7 +1,7 @@
 # Christian Herrera
 Associate Application Security Engineer | Node.js • Spring Boot • Web Security • AI/LLM Security • System Design
 
-I build backend systems and pick them apart.
+I like helping people build things they can be proud of, and keeping them safe along the way.
 
 <p align="center">
   <a href="https://christianherrera.dev">
