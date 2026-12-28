@@ -13,7 +13,7 @@ I like helping people build things they can be proud of, and keeping them safe a
 </p>
 
 <p align="center">
-  Node.js • Spring Boot • Web Security • AI/LLM Security • System Design
+Web Security • AI/LLM Security • System Design
 </p>
 
 ## Certifications
