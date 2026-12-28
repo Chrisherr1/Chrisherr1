@@ -1,5 +1,5 @@
 # Christian Herrera
-Associate Application Security Engineer | Node.js • Spring Boot • Web Security • AI/LLM Security • System Design
+**Incoming Associate Application Security Engineer**
 
 I like helping people build things they can be proud of, and keeping them safe along the way.
 
@@ -10,6 +10,10 @@ I like helping people build things they can be proud of, and keeping them safe a
   <a href="https://linkedin.com/in/christianherreradev">
     <img src="https://img.shields.io/badge/LinkedIn-4B5563?style=flat&logo=Linkedin&logoColor=white"/>
   </a>
+</p>
+
+<p align="center">
+  Node.js • Spring Boot • Web Security • AI/LLM Security • System Design
 </p>
 
 ## Certifications
