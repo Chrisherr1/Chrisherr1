@@ -1,7 +1,8 @@
 # Christian Herrera
 **Incoming Associate Application Security Engineer**
 
-I help people build things they can be proud of, and keep them safe along the way.
+I like helping people build things they can be proud of, and keeping them safe along the way.
+I also collect [words to live by](https://github.com/Chrisherr1/REPO_NAME).
 
 <p align="center">
   <a href="https://christianherrera.dev">
